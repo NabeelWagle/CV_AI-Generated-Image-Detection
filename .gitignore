@@ -34,6 +34,10 @@ downloads/
 *.crdownload
 
 # Model weights, checkpoints and experiment artifacts
+# Generated group feature caches, score arrays and baseline run directories
+features/**/*.npy
+scores/*.npz
+genimage_*/
 checkpoints/
 weights/
 *.pt

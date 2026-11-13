@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-13",
+  "base_branch": "feat/augmentation-robustness",
+  "base_commit": "fb167851df24761573bb89acba784634d0fef8ac",
+  "full_inference_rerun_after_refactor": false,
+  "local_portable_unit_tests": {
+    "passed": 10
+  },
+  "local_original_augmentation_tests": {
+    "passed": 15,
+    "permission_errors": 3,
+    "reason": "Windows symlink privilege unavailable; complete suite rerun on Linux"
+  },
+  "linux_cpu_job": {
+    "job_id": 779160,
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "original_tests_passed": 18,
+    "portable_tests_passed": 9,
+    "real_image_condition_pairs": 64,
+    "manifest_equal_to_historical": true
+  },
+  "linux_gpu_job": {
+    "job_id": 779165,
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "portable_unit_tests_passed": 10,
+    "generator": "BigGAN",
+    "images_per_condition": 32,
+    "conditions": 4,
+    "historical_prediction_max_absolute_difference": 0.0,
+    "classification_labels_equal": true,
+    "same_configuration_resume_passed": true,
+    "completed_score_groups_skipped_on_second_call": 4
+  },
+  "linux_aggregation_job": {
+    "job_id": 779164,
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "conditions": 32,
+    "metrics_tolerance": 1e-12,
+    "historical_summary_matches": true
+  },
+  "test_harness_note": "Initial GPU harness used an NFS TMPDIR and emitted an IPC cleanup warning. Final check uses compute-local temporary storage; jobs/evaluate.sbatch selects node-local temp storage.",
+  "remaining_unknowns": "See README section 8; SD v1.4 trained model has not been delivered.",
+  "refactor_corrections": [
+    "Configuration comparison is normalized to JSON so tuple/list representations do not incorrectly reject an unchanged run.",
+    "GPU job selects compute-local IPC temporary storage instead of NFS."
+  ],
+  "format_only_after_runtime_tests": {
+    "files": [
+      "evaluation/constants.py",
+      "evaluation/metrics.py"
+    ],
+    "change": "Remove extra blank lines at EOF",
+    "python_ast_unchanged": true
+  },
+  "commit_created_during_preparation": false,
+  "pushed_during_preparation": false,
+  "publication_authorization": "User explicitly authorized commit/push to feat/augmentation-robustness; fork fallback if direct push is unavailable. Actual publication is recorded by Git history."
+}

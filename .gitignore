@@ -89,3 +89,13 @@ id_ed25519*
 .DS_Store
 .vscode/
 .idea/
+
+# Each student's private evaluation assets and configuration
+/external/
+/cache/
+/manifests/
+/evaluation.local.json
+*.npz
+*.npy
+*.partial
+/slurm-*.out

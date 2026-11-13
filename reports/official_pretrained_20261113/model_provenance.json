@@ -1,0 +1,10 @@
+{
+  "head_source": "https://raw.githubusercontent.com/Yuheng-Li/UniversalFakeDetect/main/pretrained_weights/fc_weights.pth",
+  "head_sha256": "477100745713bcc957beb2b40859536859b6483fd6301b3b9293151b194c7847",
+  "head_bytes": 4083,
+  "backbone_sha256": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836",
+  "backbone_source": "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt",
+  "upstream_git_commit": "030495aea3300a8b54c0ec37ec7fe1dd7e63c619",
+  "training_domain": "ProGAN (official released head)",
+  "weights_updated": false
+}

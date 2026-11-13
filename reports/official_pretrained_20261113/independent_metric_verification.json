@@ -1,0 +1,14 @@
+{
+  "verified_conditions": 32,
+  "verified_metrics": [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1",
+    "auroc",
+    "ap"
+  ],
+  "prediction_count": 399824,
+  "error_count": 176,
+  "status": "passed"
+}

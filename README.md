@@ -1,5 +1,7 @@
 # 任务转接报告：GenImage val 准备、测试时增强与首次 UFD 预训练评测
 
+[中文](README.md) | [English](README_EN.md)
+
 交接日期：2026-11-13。目标分支：`feat/augmentation-robustness`；本轮实际采用的增强源码提交：`fb167851df24761573bb89acba784634d0fef8ac`。
 
 ## 1. 当前任务状态与模型边界

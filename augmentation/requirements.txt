@@ -1,0 +1,2 @@
+# Augmentation-only dependency; model dependencies belong to the team environment.
+Pillow==12.3.0

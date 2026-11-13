@@ -1,0 +1,9 @@
+{
+  "manifest_entries": 100000,
+  "distinct_content_sha256": 99963,
+  "duplicate_content_groups": 30,
+  "duplicate_extra_entries": 37,
+  "cross_label_duplicate_groups": 0,
+  "deduplication_applied": false,
+  "conflicts": {}
+}

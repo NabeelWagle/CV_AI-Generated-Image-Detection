@@ -1,0 +1,14 @@
+{
+  "workspace": ".",
+  "archive": "data/genimage_test.zip",
+  "manifest": "manifests/val.jsonl",
+  "output_root": "runs",
+  "ufd_root": "external/UniversalFakeDetect",
+  "head_checkpoint": "weights/fc_weights.pth",
+  "clip_checkpoint": "weights/clip/ViT-L-14.pt",
+  "model_provenance": "weights/model_provenance.json",
+  "data_revision": "71c983e6262684bc2c6b6af99582e8f568c259a5",
+  "data_sha256": "1ee98d0958a5905b4e1b2f7f44bb384069704cad8f70e741512e1911e29dba97",
+  "head_sha256": "477100745713bcc957beb2b40859536859b6483fd6301b3b9293151b194c7847",
+  "clip_sha256": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+}

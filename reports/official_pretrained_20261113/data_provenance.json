@@ -1,0 +1,29 @@
+{
+  "source": "https://huggingface.co/datasets/jzousz/GenImage/resolve/71c983e6262684bc2c6b6af99582e8f568c259a5/genimage_test.zip?download=true",
+  "mirror": "jzousz/GenImage",
+  "revision": "71c983e6262684bc2c6b6af99582e8f568c259a5",
+  "sha256": "1ee98d0958a5905b4e1b2f7f44bb384069704cad8f70e741512e1911e29dba97",
+  "bytes": 25408572820,
+  "split": "val (mirror folder: test)",
+  "images": 100000,
+  "training_images": 0,
+  "original_dataset": "https://github.com/GenImage-Dataset/GenImage",
+  "counts": {
+    "ADM/0": 6000,
+    "ADM/1": 6000,
+    "BigGAN/0": 6000,
+    "BigGAN/1": 6000,
+    "GLIDE/0": 6000,
+    "GLIDE/1": 6000,
+    "Midjourney/0": 6000,
+    "Midjourney/1": 6000,
+    "SD_v1.4/0": 6000,
+    "SD_v1.4/1": 6000,
+    "SD_v1.5/0": 8000,
+    "SD_v1.5/1": 8000,
+    "VQDM/0": 6000,
+    "VQDM/1": 6000,
+    "Wukong/0": 6000,
+    "Wukong/1": 6000
+  }
+}

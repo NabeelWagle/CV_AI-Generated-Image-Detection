@@ -35,8 +35,8 @@ flowchart LR
 | Item | Value |
 |---|---|
 | Requested resources | GPU job with 1 H800, 8 CPU cores, 32 GB of RAM, and a 12-hour time limit. Random patch preprocessing requests 8 CPU cores and 32 GB of RAM. |
-| Observed resources | Pending verification from full-run records |
-| Measured runtime | Pending verification from full-run records |
+| Observed resources | 1 NVIDIA H800 with CUDA 12.1. Actual CPU allocation and peak RAM usage remain unverified. |
+| Measured runtime | Training and validation: 50,890.09 s (14 h 8 min 10.09 s), summed across the 50 recorded epoch intervals. Resumed epochs record only the invocation that completed them. Test evaluation: 119.02 s (1 min 59.02 s). Preprocessing, calibration, and total Slurm wall time remain unverified. |
 
 When archiving results, retain `training_complete.json`, `training_history.csv`, `evaluation_timing.json`, and all Slurm job logs.
 

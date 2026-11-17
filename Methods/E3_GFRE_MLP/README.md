@@ -1,11 +1,5 @@
 # E3 GFRE Reconstruction Residuals and an MLP
 
-> **For a better view of this README and its diagrams, open Markdown Preview in VS Code.**
-
-| Action | Mac | Windows |
-| --- | --- | --- |
-| Open Markdown Preview | `⌘ + Shift + V` | `Ctrl + Shift + V` |
-
 ## Experiment Workflow
 
 ```mermaid

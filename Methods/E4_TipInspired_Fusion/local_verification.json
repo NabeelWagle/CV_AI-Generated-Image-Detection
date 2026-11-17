@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "experiment": "E4",
+  "synthetic_tests": 6,
+  "local_environment": {
+    "python": "3.12.14",
+    "torch": "2.15.0",
+    "numpy": "2.3.5",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "Pillow": "13.0.0"
+  },
+  "protocol": {
+    "seed": 42,
+    "shots_per_class": 16,
+    "alpha": 1,
+    "beta": 5.5,
+    "formula": "sigmoid(z_original + u_ai - u_real)"
+  },
+  "checks": [
+    "Two-class softmax / binary sigmoid equivalence",
+    "Literal unnormalized class support sums",
+    "Raw original-head inputs and frozen parameters",
+    "Deterministic training-only 16-shot cache",
+    "Zero-norm and nonfinite rejection",
+    "Block interruption recovery equals uninterrupted computation",
+    "Committed score corruption rejected",
+    "Classifier/cache lock tampering rejected",
+    "Independent calibration and threshold tie rules",
+    "Original 14-field prediction schema and 18-field metric schema",
+    "Eight sources, 16 metric rows, 16 plots, 8 fixed panels",
+    "Exported results independently compared",
+    "Branch/fusion formulas, original scores and all metrics independently recomputed",
+    "Standalone CLI check/all/completed-resume and changed-config rejection",
+    "Comparison import without torch",
+    "Python and Slurm syntax",
+    "Synthetic example panel and comparison plot visually reviewed"
+  ],
+  "actual_first_round_checks": {
+    "cache_splits": 11,
+    "feature_rows": 423773,
+    "cache_checksums_shapes_order_finite_values": "passed",
+    "original_head_sha256": "550aa5f6b3fac228439a869305ec8e77ff6eda2cfd2d5e1cd5010f2155b20e06",
+    "original_E0_metrics_recomputed": true,
+    "fixed_training_cache_construction": "passed",
+    "cache_key_norm_max_error": 1.1920928955078125e-07,
+    "original_head_calibration_samples": 16193,
+    "original_head_calibration_max_absolute_error": 4.76837158203125e-07
+  },
+  "not_run": [
+    "Formal E4 calibration or eight-source evaluation",
+    "CUDA/H800 execution",
+    "Slurm submission",
+    "Server original-image access"
+  ],
+  "note": "Synthetic software-check scores are not real experiment results. Original-head reproduction does not evaluate E4 fusion."
+}

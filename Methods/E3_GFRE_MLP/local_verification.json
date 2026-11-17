@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "synthetic_data_only": true,
+  "local_environment": {
+    "python": "3.12.14",
+    "torch": "2.15.0",
+    "numpy": "2.3.5",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "Pillow": "13.0.0"
+  },
+  "checks": {
+    "tests_per_package": 7,
+    "total_package_tests": 21,
+    "standalone_training_calibration_evaluation_export_comparison": true,
+    "ae_l1_loss_and_fake_only_training": true,
+    "frozen_ae_during_classification": true,
+    "ae_and_classifier_epoch_boundary_resume_equivalence": true,
+    "early_stopping": true,
+    "model_lock_tampering_rejected": true,
+    "original_csv_schema_compatibility": true,
+    "mismatched_test_image_identity_rejected": true,
+    "python_and_shell_syntax": true,
+    "cli_help": true,
+    "synthetic_example_panel_visually_reviewed": true,
+    "synthetic_comparison_plot_visually_reviewed": true
+  },
+  "original_baseline_checks": {
+    "feature_cache_splits": 11,
+    "feature_rows": 423773,
+    "checksums_shapes_dtypes_finite_values_label_order": true,
+    "e0_predictions_and_metrics_recomputed": true,
+    "e0_test_rows": 99879,
+    "e0_test_identity_sha256": "307ea66371a24576f320ccbcfd093fb9200f4eeaf753c3baebfcf22d1e256060"
+  },
+  "not_run": [
+    "Real full-data AE or classifier training",
+    "CUDA/H800 execution",
+    "Slurm submission",
+    "Server image path mapping and original example image read access"
+  ],
+  "note": "Synthetic scores are software checks only and are not project experiment results.",
+  "package": "E3_GFRE_MLP"
+}

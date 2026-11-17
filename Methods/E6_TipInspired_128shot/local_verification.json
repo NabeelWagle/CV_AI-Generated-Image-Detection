@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "synthetic_checks": [
+    "E4 to E5 to E6 CLI pipeline",
+    "Nested deterministic 128-shot cache with original keys preserved",
+    "16-shot E5 support equivalence",
+    "Hand-computed 128-shot scaled support and final logits",
+    "ROC ties, endpoints and 5% FPR cap",
+    "Exact original test logits and output schema",
+    "Prediction-derived metric check and tamper rejection"
+  ],
+  "real_baseline_feature_index_checks": 11,
+  "formal_E6_evaluation_executed": false
+}

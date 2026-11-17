@@ -1,0 +1,24 @@
+{
+  "baseline_name": "full_20261104_220415",
+  "files": {
+    "config.json": "f0c7828b80a568069a20b08ad64fa5f183204b4135100e07514e1b55b77e76dd",
+    "identity.json": "b1b7ba1c41a160b8444b408e2238024cbdf387a03d592fe7e8631b9594156f49",
+    "manifest.json": "8d813881c3d53208e4f2758e82a75fc0f6f7d5695b4db68a3ec54a270fd9cfea",
+    "test_manifest.json": "a4967f7a2f7c807ef564ec0354085157b43155636edd21512bc7de6cf5446150",
+    "example_manifest.json": "9b9042636da6fb8da1ee177cecf49ff072f1619976d9c8ba33a54a0391af4e0b",
+    "counts.json": "d7aab9d417ac39fe63c2f18884bcbb53090d62d12cbe36de2ccd988415760dae",
+    "clean_test_counts.json": "8899442daeffe28f8cd7b16555fb29e0653152d5d09f019da5bba8c9e5f9da05",
+    "test_deduplication_provenance.json": "4420f99c58bd14f3954722b7fcea5f69c0e67530df611be7eec6510105ec1798",
+    "features/calibration/index.json": "7164d22a5b93ed607088995fd54384245ff9098b8ac14d7930418b44a7b1a984",
+    "features/test_ADM/index.json": "b6c3683c18c702212fc1513719085b81fcac67cb9e995d910ff7a7f4339630fd",
+    "features/test_BigGAN/index.json": "23277aeacc3d5ea89372098d18a5628425b06e3eefa2729cc60464fd808a78cf",
+    "features/test_GLIDE/index.json": "2c889038dd00f0c60d90c43d40b7c1ebe22f59f11d96a675e3fbb16569e8400f",
+    "features/test_Midjourney/index.json": "9c961f092421f652bb68a06cc291c2d3fda7d12a6a99ba3d74ad61452185609c",
+    "features/test_SD_v1.4/index.json": "1645dba15213830c57c4b77fe8a1e6846558d3a0ddc3e9608e268ca21f4c044b",
+    "features/test_SD_v1.5/index.json": "ac70840bffb7c6a3dfba72da01f4e840bd88e03db11da6eda987c284207f4cfd",
+    "features/test_VQDM/index.json": "0f8a6b51d831cad847fab74d065606b2310c8ba59cb6f85043e10c77b294f8e3",
+    "features/test_Wukong/index.json": "044cf14e01865bdac22a00fe7aa94093cacc2973b2c653edd8ea7312bc4abb96",
+    "features/train/index.json": "f142fe13d645b57a11ba2f02e5dadaa9b8a2047866993428f1862cd4083c8872",
+    "features/validation/index.json": "18f2e50c267f1f22785de170d1962efff915757f34efa6cac211b29868065f01"
+  }
+}

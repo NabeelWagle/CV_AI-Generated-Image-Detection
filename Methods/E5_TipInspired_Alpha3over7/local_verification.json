@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "alpha_fraction": "3/7",
+  "synthetic_checks": [
+    "Exact formula and 0.5 decision equivalence",
+    "E4 calibration chunks and exported-result fallback",
+    "Identical predictions across synthetic calibration routes",
+    "First-round output schemas and 24 figures",
+    "Paired decisions reconcile with accuracy",
+    "Tampered E4 input rejected"
+  ],
+  "formal_evaluation_executed": false,
+  "formal_e4_results_available_locally": false
+}

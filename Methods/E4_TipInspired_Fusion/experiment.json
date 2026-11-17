@@ -1,0 +1,23 @@
+{
+  "experiment": "E4",
+  "name": "Tip-inspired cache logit addition",
+  "seed": 42,
+  "shots_per_class": 16,
+  "alpha": 1.0,
+  "beta": 5.5,
+  "query_batch_size": 128,
+  "resume_chunk_size": 1024,
+  "raw_head_batch_size": 1024,
+  "feature_dim": 768,
+  "class_order": [
+    "Real",
+    "AI"
+  ],
+  "key_normalization": "L2 float32; cache branch only",
+  "support_reduction": "sum float64; no averaging or support normalization",
+  "formula": "sigmoid(z_original + alpha * (u_ai - u_real))",
+  "legacy_threshold": 0.42988142371177673,
+  "augmentation": false,
+  "training": false,
+  "paper_code_url": "https://github.com/gaopengcuhk/Tip-Adapter/blob/main/main_imagenet.py"
+}

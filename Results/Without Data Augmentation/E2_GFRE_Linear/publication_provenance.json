@@ -1,0 +1,13 @@
+{
+  "experiment": "E2",
+  "seed": 42,
+  "test_images": 99879,
+  "original_prediction_identity_sha256": "307ea66371a24576f320ccbcfd093fb9200f4eeaf753c3baebfcf22d1e256060",
+  "published_prediction_identity_sha256": "ba753d167862ca66658200e1852433cea7004c9287253063c0817e36a31192e2",
+  "reference": "Uploaded E3_GFRE_MLP.zip ordered source/image_path/label identity",
+  "original_completed_sha256": "60bfbf7430121ef563b25d25042d9d4be019dd25acc48a7f72bcd5051cc34bf6",
+  "original_predictions_sha256": "7b106e07c318b6ad40eab4a00f622e7ccd6f9c2aca21ecab089b5c6f2de3a01f",
+  "published_predictions_sha256": "a4b4015f756b3867e45f0ca7e9edc8b6fa225543a4612ad9b98feee9d727d713",
+  "transformation": "Only image_path made dataset-relative; numeric predictions unchanged. Original run verified with result_checks.inspect_seed.",
+  "roc_diagnostics": "Derived from existing predictions using the original full-E7 comparison.recall_at_fpr function; no new inference."
+}

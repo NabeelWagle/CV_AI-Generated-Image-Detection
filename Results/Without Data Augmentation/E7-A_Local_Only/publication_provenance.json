@@ -1,0 +1,12 @@
+{
+  "experiment": "E7-A",
+  "seed": 42,
+  "test_images": 99879,
+  "original_prediction_identity_sha256": "307ea66371a24576f320ccbcfd093fb9200f4eeaf753c3baebfcf22d1e256060",
+  "published_prediction_identity_sha256": "ba753d167862ca66658200e1852433cea7004c9287253063c0817e36a31192e2",
+  "reference": "Uploaded E3_GFRE_MLP.zip ordered source/image_path/label identity",
+  "original_completed_sha256": "05f14a152b3321ddd61ef32443a34b5bb620fad0bfaa5d319b20914ae99697a9",
+  "original_predictions_sha256": "798ede0a7277c0709a7a7963e2a59002123a11bd6f481e21508b8981f91d525b",
+  "published_predictions_sha256": "bfecd5b788f1a8860ad5698c7d832a87b48d7e5f93009c1a2421663db2cda5e3",
+  "transformation": "Only image_path made dataset-relative; numeric predictions unchanged. Original run verified with result_checks.inspect_seed."
+}

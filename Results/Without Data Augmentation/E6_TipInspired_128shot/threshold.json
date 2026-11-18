@@ -1,0 +1,11 @@
+{
+  "threshold": 0.4594008985129868,
+  "comparison": ">=",
+  "criterion": "accuracy",
+  "source": "independent SD_v1.4 calibration split for E6 fused score",
+  "checkpoint_sha256": "550aa5f6b3fac228439a869305ec8e77ff6eda2cfd2d5e1cd5010f2155b20e06",
+  "manifest_sha256": "8d813881c3d53208e4f2758e82a75fc0f6f7d5695b4db68a3ec54a270fd9cfea",
+  "calibration_cache_sha256": "7164d22a5b93ed607088995fd54384245ff9098b8ac14d7930418b44a7b1a984",
+  "calibration_accuracy": 0.9802383746063114,
+  "note": "Decision threshold selection is not probability calibration."
+}

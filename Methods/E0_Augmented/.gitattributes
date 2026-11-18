@@ -1,0 +1,2 @@
+# Preserve hash-verified experiment source; allow its existing extra EOF newline.
+integration/online_training.py whitespace=-blank-at-eof

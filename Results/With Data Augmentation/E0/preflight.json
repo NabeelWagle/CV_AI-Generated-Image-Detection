@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "train": 291508,
+  "validation": 16193,
+  "rows": 307701,
+  "assigned_conditions": {
+    "blur": 73192,
+    "clean": 88957,
+    "jpeg": 73113,
+    "resolution": 72439
+  },
+  "executed_conditions": {
+    "blur": 73192,
+    "clean": 89553,
+    "jpeg": 73113,
+    "resolution": 71843
+  },
+  "small_image_fallbacks": 596,
+  "input_audit_sha256": "f3a38bdf663857397d177770e567fbed6cedfdbbd964c5341c9c8635d595eacb"
+}

@@ -1,0 +1,27 @@
+{
+  "data_root": "/home/gjiab/ARIN5201-ML for CV/Project/Datasets",
+  "sd14_train_dir": "imagenet_ai_0419_sdv4/train",
+  "test_dirs": {
+    "Midjourney": "imagenet_midjourney/val",
+    "SD_v1.4": "imagenet_ai_0419_sdv4/val",
+    "SD_v1.5": "imagenet_ai_0424_sdv5/val",
+    "ADM": "imagenet_ai_0508_adm/val",
+    "GLIDE": "imagenet_glide/val",
+    "Wukong": "imagenet_ai_0424_wukong/val",
+    "VQDM": "imagenet_ai_0419_vqdm/val",
+    "BigGAN": "imagenet_ai_0419_biggan/val"
+  },
+  "class_folders": {"real": "nature", "fake": "ai"},
+  "ufd_repo": "/home/gjiab/UniversalFakeDetect",
+  "clip_weights": "/home/gjiab/ARIN5201-ML for CV/Project/Model/ViT-L-14.pt",
+  "output_dir": "/home/gjiab/ufd_sd14_results/REPLACE_WITH_NEW_FULL_RUN_NAME",
+  "seed": 42,
+  "feature_dim": 768,
+  "threshold": 0.5,
+  "extraction_workers": 4,
+  "cpu_threads": 4,
+  "head_batch_size": 256,
+  "max_epochs": 50,
+  "patience": 5,
+  "min_delta": 0.0001
+}

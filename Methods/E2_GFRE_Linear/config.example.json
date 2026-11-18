@@ -1,0 +1,7 @@
+{
+  "baseline_dir": "/REPLACE_WITH_ABSOLUTE_PATH/full_20261104_220415",
+  "output_dir": "/REPLACE_WITH_ABSOLUTE_PATH/E2_GFRE_Linear_results",
+  "image_root": "/REPLACE_WITH_ABSOLUTE_PATH/Datasets",
+  "device": "cuda",
+  "cpu_threads": 4
+}

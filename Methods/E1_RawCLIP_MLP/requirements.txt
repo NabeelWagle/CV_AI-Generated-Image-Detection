@@ -1,0 +1,7 @@
+# Reuse the already working SuperPOD environment; do not blindly reinstall CUDA PyTorch.
+torch==2.5.1
+numpy>=1.24,<2
+Pillow>=9.1
+matplotlib>=3.7
+scikit-learn>=1.3,<1.7
+# torchvision, CLIP weights and the UFD repository are not loaded for cached-feature training.

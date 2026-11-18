@@ -1,0 +1,49 @@
+{
+  "experiment": "E2",
+  "name": "GFRE residual + Linear",
+  "kind": "linear",
+  "residual": true,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "feature_dim": 768,
+  "feature_normalization": "none",
+  "image_augmentation": false,
+  "ae": {
+    "widths": [
+      768,
+      512,
+      256,
+      512,
+      768
+    ],
+    "loss": "mean_L1",
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 50,
+    "patience": 5,
+    "min_delta": 1e-05
+  },
+  "classifier": {
+    "mlp_widths": [
+      768,
+      256,
+      64,
+      1
+    ],
+    "loss": "BCEWithLogitsLoss",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "batch_size": 256,
+    "max_epochs": 50,
+    "patience": 5,
+    "min_delta": 0.0001
+  },
+  "threshold": 0.5,
+  "calibration": "maximize independent SD_v1.4 calibration accuracy; tie closest to 0.5, then smaller",
+  "initialization": "Kaiming normal hidden linear layers; final linear Normal(0,0.02); zero biases",
+  "paper_url": "https://ijcai.org/proceedings/2026/0131.pdf"
+}

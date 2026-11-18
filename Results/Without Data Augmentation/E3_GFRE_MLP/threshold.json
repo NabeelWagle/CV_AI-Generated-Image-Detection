@@ -1,0 +1,12 @@
+{
+  "threshold": 0.5889647006988525,
+  "comparison": ">=",
+  "criterion": "accuracy",
+  "source": "independent SD_v1.4 calibration split",
+  "checkpoint_sha256": "5d0c9851b51a64857f18c4f1700a304b7e39e9792c3770b4eb1833d1a2b189af",
+  "manifest_sha256": "8d813881c3d53208e4f2758e82a75fc0f6f7d5695b4db68a3ec54a270fd9cfea",
+  "calibration_cache_sha256": "7164d22a5b93ed607088995fd54384245ff9098b8ac14d7930418b44a7b1a984",
+  "ae_state_sha256": "3ff998cac4f0c1e7127c95a1d7850b3e8f044e57c508ca636410052e45df8dab",
+  "calibration_accuracy": 0.8661149879577595,
+  "note": "Decision threshold selection is not probability calibration."
+}

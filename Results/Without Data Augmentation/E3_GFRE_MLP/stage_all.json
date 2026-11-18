@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "elapsed_seconds": 458.094982534647,
+  "gpu_name": "NVIDIA H800",
+  "peak_allocated_gb": 0.101594624,
+  "peak_reserved_gb": 0.119537664
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "context": {
+    "binding_sha256": "beaf08731854d92affed3ac22fd95e2d192d72394e2a59b31eff6d9bcbde57fe",
+    "resnet_weights_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+    "trainable_parameters": 47188225,
+    "full_e7_trainable_parameters": 47188225,
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA H800",
+    "epochs": 50,
+    "train_count": 291508,
+    "validation_count": 16193
+  },
+  "epochs": 50,
+  "best_epoch": 40,
+  "validation_bce": 0.0003550143826068959,
+  "checkpoint_sha256": "b4f37f65fdaca612070d71bf595f157e94a652571fb477d85644357fa9f97f80",
+  "optimizer_updates": 455500
+}

@@ -1,0 +1,11 @@
+{
+  "threshold": 0.39840644061182034,
+  "comparison": ">=",
+  "criterion": "accuracy",
+  "source": "independent SD_v1.4 calibration split",
+  "checkpoint_sha256": "b4f37f65fdaca612070d71bf595f157e94a652571fb477d85644357fa9f97f80",
+  "manifest_sha256": "8d813881c3d53208e4f2758e82a75fc0f6f7d5695b4db68a3ec54a270fd9cfea",
+  "patch_index_sha256": "59eb7c5d7f085f25eac79c22b3e2e9c976590e80945d45af4e40918015679752",
+  "calibration_accuracy": 1.0,
+  "calibration_bce": 0.0004244353502224925
+}

@@ -1,0 +1,517 @@
+{
+  "exploratory": true,
+  "seed": 42,
+  "threshold": 0.5,
+  "studies": {
+    "small_3epoch": {
+      "split": "validation",
+      "train_images": 800,
+      "validation_images": 200,
+      "epochs": 3,
+      "arms": {
+        "original": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    112,
+                    112
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 3
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "3695f8f0c1f8f706eda0817bda959a1608d9b56ebe7213f1ca4fac4c82cb7590",
+          "training_history_sha256": "4e59db206b110f25a526a76aed053c7bde7cb0e129e9775d1d094942c788b40a"
+        },
+        "reduced": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.5,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    112,
+                    112
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 3
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "2c35787975265fa19c4f63e57969321deb8f5c66868046bbbf548e3b9806a1e5",
+          "training_history_sha256": "e948aec86308a6483594daf94c369185cd87f1d9af0eafed76d0b3a5d526ed12"
+        },
+        "clean": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 1.0,
+                "corruption": {
+                  "name": "clean"
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "ef88ab4a9e9e6279d9131b7f9a410644d525d0c827a2a83bb63d9293b8be646a",
+          "training_history_sha256": "c7721935ea94375d614a20c4e039a1cc452e632433a5c08ea2f16e19ca0d0a39"
+        },
+        "jpeg50": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.5,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.5,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "733f24f95b45b89646c6016d61fc85d71d499f7c37853661c958f14c417a99b4",
+          "training_history_sha256": "68fa5eb08f1a995b6e4532d49a2f79a3681126f4f29502387cab652a8bac98cc"
+        },
+        "mild": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 75,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    168,
+                    168
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 1.5
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "e2d03519b579740facd97b8f660e26e4cdb7039c901361516c9d2f045f4d6f5d",
+          "training_history_sha256": "74fbb571f5ec4d8f19feea85adcd09efc3189db968c4d810ee9beeb680e49cf5"
+        },
+        "mild50": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.5,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 75,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    168,
+                    168
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 1.5
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "0b48e935da0543f734d15d7180cdd3befbb0ec1f555dc57d84d13da8bbc20222",
+          "training_history_sha256": "7966302f2f73f40cfbdd95394aab657c8faea6aad629a15c47e6bb5a8ce97beb"
+        },
+        "resblur": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.15,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.3,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    112,
+                    112
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.3,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 3
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "f8c06102fa01f37fb267943edccb6d6dba55e0519551a3cb02423d223e1d9238",
+          "training_history_sha256": "372beed13bfdc14566f21ceaa75065616f54b25e19336aa3839fd757b22564f7"
+        }
+      },
+      "summary_sha256": "54e7350fabe904f12c0c77a9602e1dbb3e65ec564281f2b1c9d931f904287509",
+      "predictions_sha256": "13b20faa26da0e43faab8fc71b36966a27542b02c78525212651dc9faf688383",
+      "run_sha256": "0d9959fd0afee542d9dd48ae109367ddfd84c60a307291ad830b3287ce29008e",
+      "clean_parity": {
+        "original": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "reduced": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "clean": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "jpeg50": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "mild": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "mild50": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "resblur": {
+          "n": 200,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        }
+      },
+      "failures": 0
+    },
+    "larger_15epoch": {
+      "split": "validation",
+      "train_images": 2000,
+      "validation_images": 1000,
+      "epochs": 15,
+      "arms": {
+        "original": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    112,
+                    112
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 3
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "7097073184804a6bd5cc615d747779374632d9f66eda98cb3e70010b5533bde0",
+          "training_history_sha256": "018615d3bde7bdd628438bf75c6d7b7104c11def617d824476a96c09ee05152a"
+        },
+        "reduced": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.5,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    112,
+                    112
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.16666666666666666,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 3
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "7a2177983e7bf262924e6b7d718af56458b3f28a6d91b61145dac975c6a8cf32",
+          "training_history_sha256": "47b7cf04e07a0e76d6930b2747ecfaedc44f197ead1c61030800ad0cb030a869"
+        },
+        "resblur": {
+          "policy": {
+            "seed": 42,
+            "selection": "sha256(seed, relative_path); fixed across epochs",
+            "choices": [
+              {
+                "probability": 0.25,
+                "corruption": {
+                  "name": "clean"
+                }
+              },
+              {
+                "probability": 0.15,
+                "corruption": {
+                  "name": "jpeg",
+                  "quality": 65,
+                  "subsampling": 2
+                }
+              },
+              {
+                "probability": 0.3,
+                "corruption": {
+                  "name": "resolution",
+                  "size": [
+                    112,
+                    112
+                  ],
+                  "downsampling": "bicubic",
+                  "upsampling": "bicubic",
+                  "restore_size": true
+                }
+              },
+              {
+                "probability": 0.3,
+                "corruption": {
+                  "name": "blur",
+                  "sigma": 3
+                }
+              }
+            ],
+            "small_image_policy": "clean_fallback",
+            "feature_cache": false,
+            "augmented_images_saved": false
+          },
+          "checkpoint_sha256": "47603e26df4f0c14b954f384762fa8827c0edb0b680e3c696f2d463a86930882",
+          "training_history_sha256": "c132e3d6a0e03d518de2af1d9bed473c8c13bbb48dec60a7efe4d2f3ea1d3ce4"
+        }
+      },
+      "summary_sha256": "05b54731599a0c920ca04d15a10d1f21a654fbde3cfe41e3ab8ade959e0c1420",
+      "predictions_sha256": "98e52d7358fc80b151a89ca66365dd6653cb47911a1b75ab0d1f37e2bb257e8d",
+      "run_sha256": "fd33ffdd25f7c6e67d8b3ee8236100817954be55567e23c7229a22fa91e18c7c",
+      "clean_parity": {
+        "original": {
+          "n": 1000,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "reduced": {
+          "n": 1000,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        },
+        "resblur": {
+          "n": 1000,
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "threshold_disagreements": 0
+        }
+      },
+      "failures": 0
+    }
+  }
+}

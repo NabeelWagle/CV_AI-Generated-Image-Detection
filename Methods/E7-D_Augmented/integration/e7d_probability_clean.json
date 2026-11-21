@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "small_image_policy": "clean_fallback",
+  "choices": [
+    {
+      "probability": 1.0,
+      "corruption": {
+        "name": "clean"
+      }
+    }
+  ]
+}

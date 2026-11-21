@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "small_image_policy": "clean_fallback",
+  "choices": [
+    {
+      "probability": 0.25,
+      "corruption": {
+        "name": "clean"
+      }
+    },
+    {
+      "probability": 0.25,
+      "corruption": {
+        "name": "jpeg",
+        "quality": 65,
+        "subsampling": 2
+      }
+    },
+    {
+      "probability": 0.25,
+      "corruption": {
+        "name": "resolution",
+        "size": 112,
+        "downsampling": "bicubic",
+        "upsampling": "bicubic",
+        "restore_size": true
+      }
+    },
+    {
+      "probability": 0.25,
+      "corruption": {
+        "name": "blur",
+        "sigma": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+outputs/
+weights/
+*.pth
+*.pt
+*.npy
+*.npz
+*.zip
+*.tar.gz
+.env*

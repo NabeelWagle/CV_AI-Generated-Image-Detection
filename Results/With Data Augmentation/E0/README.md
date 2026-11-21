@@ -21,7 +21,7 @@ These are arithmetic macro averages over eight generators at score_ai >=0.5,
 using the audited99,879-image test manifest. Models use the same features for each
 condition. Main metrics are accuracy/AUROC/AP. This is one seed, not statistical
 significance or evidence of improvement for every generator/metric. Resolution
-AUROC/AP do not improve despite improved fixed-threshold accuracy; see JSON.
+AUROC/AP do not improve despite improved fixed-threshold accuracy; see historical_robustness/robustness_summary.json.
 
 Validation accuracy0.9670228, AUROC0.9956389, AP0.9953837. Validation and clean test
 metrics were independently recomputed from received per-image predictions.
@@ -44,20 +44,15 @@ Load using torch.load(...,map_location='cpu',weights_only=True), load_state_dict
 eval; score_ai=sigmoid(head(raw_float32_clip_features)), prediction=score_ai>=0.5.
 Do not reuse the original E0 calibrated threshold0.429881 for this new head.
 
-## Audit limits
+## Published file layout and evaluation provenance
 
-Training audit307,701 rows (including validation),596 training fallbacks, checkpoint
-identity, code hashes, validation16,193 and clean test99,879 predictions passed local
-acceptance. Robustness64 CSV rows and JSON summaries agree internally; corrupted
-features were not independently re-extracted/recomputed during acceptance.
-The historical176 test-resolution fallbacks lack per-image audit in the received
-bundle. Current cache resume checks only filenames and does not bind cache files
-to source/configuration. Keep the historical caches; do not mix runs or report the
-cache provenance as independently verified. Test-time Clean fallback differs from
-the older pretrained reference's rejected-small-image protocol.
-Full wall-clock runtime is unavailable; the11.72s completion invocation is not total
-training time. Pillow12.2.0 here differs from original E0's12.3.0; preprocessing
-parity gates passed on small samples, not an all-image cross-version equivalence proof.
+summary.json and metrics_by_source.csv are the canonical original clean-test export, with recomputed Precision, Recall, F1 and confusion counts at the fixed threshold. No calibrated result is published for this augmented head. Do not reuse the original E0 calibrated threshold.
+
+robustness/ contains the newer streaming re-evaluation of this same E0+Aug checkpoint performed alongside E7-D evaluation. The new per-image records bind ordered paths, labels and original SHA256 to the fixed test manifest, and record actual corruption, dimensions and fallback reasons. Source metrics were recomputed from those predictions; 176 resolution fallbacks and zero failures were verified. The clean classification decisions match the original clean export. Small numerical score differences can slightly change AUROC/AP; the two exports are not represented as bitwise equal.
+
+historical_robustness/ retains the earlier published tables unchanged. That historical run only checked cache filenames on resume; its received bundle lacked per-image fallback audit and its corrupted features were not independently recomputed at initial acceptance. Use the newer robustness/ tables for the audited E0+Aug condition metrics. Original unaugmented E0 corruption scores in the top comparison remain historical reference results, with their original limitations; the new run does not retrospectively validate those caches.
+
+Training audit (307,701 rows including validation), checkpoint identity and clean predictions passed the original acceptance. Full training wall-clock time is unavailable; completion-invocation time is not total training time. Pillow versions differ across historical runs; parity on selected images is not proof of all-image cross-version equivalence. This is a single-seed experiment, without significance testing.
 
 No raw images, weights, feature caches, full predictions or original reference
 packages are stored in this Git folder. Code and commands: [E0 integration](../../../Methods/E0_Augmented/README.md).

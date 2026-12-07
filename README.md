@@ -18,7 +18,7 @@ The repository separates **source code**, **experimental results**, **dataset au
 ├── Methods/                          # E1-E7 extensions and E7 ablations
 └── Results/
     ├── Without Data Augmentation/    # Clean-training experiment reports and predictions
-    └── With Data Augmentation/       # Reserved for augmented-training results
+    └── With Data Augmentation/       # E0 and E7-D augmented-training and robustness results
 ```
 
 Folder names and capitalization in links follow the GitHub repository.
@@ -33,7 +33,7 @@ Folder names and capitalization in links follow the GitHub repository.
 | [baseline/E0_UFD](baseline/E0_UFD/) | The retrained E0 baseline: data auditing and splitting, frozen CLIP feature extraction, linear-head training, threshold selection, and eight-source evaluation. This pipeline produces the manifests and feature caches reused by later methods. |
 | [Methods](Methods/) | Experiment-specific implementations, configuration files, dependency lists, and run instructions for the extensions and ablations listed below. Read each method's README before running it. |
 | [Results/Without Data Augmentation](Results/Without%20Data%20Augmentation/) | Published E0-E7-D clean-training results. Each experiment has a report, per-source metrics, per-image predictions, and evaluation figures; additional artifacts vary by experiment. The folder's [README](Results/Without%20Data%20Augmentation/README.md) indexes the reports and prediction CSVs. |
-| [Results/With Data Augmentation](Results/With%20Data%20Augmentation/) | Intended destination for augmented-training results. At the time of writing, this directory on `main` contains a placeholder `test` file; it is not a published result bundle. |
+| [Results/With Data Augmentation](Results/With%20Data%20Augmentation/) | Published augmented-training results for [E0](Results/With%20Data%20Augmentation/E0/README.md) and [E7-D](Results/With%20Data%20Augmentation/E7-D_Shared_Encoder/README.md). Includes clean-test metrics, JPEG/resolution/blur robustness evaluations, experiment reports, and provenance records. See the augmented-training guide below for current, historical, and exploratory result folders. |
 
 The two baseline folders serve different purposes: **official UFD** retains its ProGAN-trained head, whereas **E0** trains a new classifier on SD v1.4. Their training data, preprocessing, calibration sets, and historical test protocols differ; consult their individual reports before comparing results.
 
@@ -57,6 +57,21 @@ The following table maps each experiment to its implementation and published cle
 | E7-D | Process all four DCT-selected patches with one shared ResNet-50 encoder and fuse them with CLIP features. | [Code](Methods/E7-D_Shared_Encoder/) | [Report](Results/Without%20Data%20Augmentation/E7-D_Shared_Encoder/README.md) |
 
 GFRE-, Tip-Adapter-, and AIDE-inspired methods are project implementations. Their experiment names do not imply exact reproduction of every setting in the original papers.
+
+### Augmented-training results
+
+The [With Data Augmentation](Results/With%20Data%20Augmentation/) directory contains two published experiments. Both retrain on the original SD v1.4 training split with fixed per-image choices among Clean, JPEG quality 65, resolution 112 bicubic down/up, and Pillow Gaussian blur radius 3, each assigned with probability 25% at seed 42. Validation remains clean. The reports document clean fallbacks for resolution assignments on small images.
+
+| Experiment | Published results and evaluation scope | Code | Results |
+| --- | --- | --- | --- |
+| E0 + Augmentation | Augmented CLIP linear probe. The experiment root contains the canonical clean-test metrics, training history, and provenance records. `robustness/` contains the newer audited evaluation on clean and perturbed images; `historical_robustness/` preserves the earlier exports. | [Code](Methods/E0_Augmented/README.md) | [Report](Results/With%20Data%20Augmentation/E0/README.md) · [Audited robustness](Results/With%20Data%20Augmentation/E0/robustness/README.md) |
+| E7-D + Augmentation | Augmented shared-encoder CLIP/local-patch detector. The experiment root contains formal clean-test metrics and publication provenance. `robustness/` compares augmented and unaugmented checkpoints on matched transformed test images. `exploratory_pilots/` contains separate validation-only studies. | [Code](Methods/E7-D_Augmented/README.md) | [Report](Results/With%20Data%20Augmentation/E7-D_Shared_Encoder/README.md) · [Matched robustness comparison](Results/With%20Data%20Augmentation/E7-D_Shared_Encoder/robustness/README.md) |
+
+The audited robustness evaluations use the same 99,879-image test manifest, a fixed decision threshold of 0.5, and unweighted eight-source averages. For E0 + Augmentation, no calibrated-threshold result is published; do not reuse the original E0 threshold. For E7-D + Augmentation, the independently selected calibration threshold is also 0.5.
+
+Use E0's newer `robustness/` exports for audited condition metrics; its historical unaugmented E0 corruption scores retain their documented limitations. E7-D's `exploratory_pilots/` studies are not formal test-set results. Interpret perturbation gains alongside clean-image performance: augmented E7-D improves accuracy under the three tested perturbations but reduces clean-test accuracy.
+
+These folders publish summary/per-source metrics and provenance artifacts. Full per-image predictions, checkpoints, feature caches, and raw images are retained outside Git; consult the experiment reports for access and reproduction details.
 
 ## Data and evaluation protocol
 
@@ -94,6 +109,8 @@ Start with the experiment's result `README.md` for its method, thresholds, metri
 | `roc_diagnostics_*.csv` | Inspect additional operating-point diagnostics, where published. |
 
 In prediction exports, `p_ai` is the continuous AI-class score. `default_confidence` and `calibrated_confidence` refer to the score assigned to the predicted class under the corresponding threshold; they are not independently calibrated probabilities. Use continuous AI-class scores for AUROC and AP.
+
+For the augmented-training folders, root-level `summary.json` and `metrics_by_source.csv` describe clean testing; the corresponding files under `robustness/` describe condition-specific evaluations. Their schemas differ from the two-threshold clean-training exports above. Follow each experiment's README when selecting or comparing files.
 
 ## Reproduction starting points
 

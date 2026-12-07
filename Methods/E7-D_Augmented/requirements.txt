@@ -1,0 +1,9 @@
+numpy
+Pillow
+torch
+torchvision
+scikit-learn
+scipy
+ftfy
+regex
+tqdm

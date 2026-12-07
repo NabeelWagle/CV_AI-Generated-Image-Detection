@@ -1,0 +1,12 @@
+{
+  "README.md": "5f496342936ecb1889f8ad0f9499a7460ee9d203c01683e7cddc17e7165b0ac5",
+  "exploratory_pilots/README.md": "f932d4ffc64db97568a44ad8f4c970fc321f5b25d4646cf2c1d15a729fca2d65",
+  "exploratory_pilots/metrics_by_strategy.csv": "bf389fdeccd5e0d695e16013d0ead799aebd61fcb73f1ac27e5b0da0f44806e7",
+  "exploratory_pilots/summary.json": "1dc4af78a82d4615e4110562f05e3a6ea835a711cb276dc4c7f969396369e779",
+  "metrics_by_source.csv": "1e6e7293d46196acad698fc0b7ad6ff330bad9cfba019b33af7c82b6e7728676",
+  "publication_provenance.json": "3ff5b2dbd435f002538e29f6c8323e00dd343d3dd8954f90ad5447ef9e75f1de",
+  "robustness/README.md": "e54b110e770a861980e5c62880cdc8fcaf671923d16026566c59d790f30cc794",
+  "robustness/metrics_by_source.csv": "2b8db309b1bee5a3719519573d5699d870cce2200abac366c3133b29c8c279fb",
+  "robustness/summary.json": "fcaeb77a2fa3b9c49ca31fbc8889f3797cd7bdc36e9341533a2d28795ec1951c",
+  "summary.json": "c4d7911a5440d3d495a4d396d23b4d14e765986b9b545de476dad914338de25d"
+}

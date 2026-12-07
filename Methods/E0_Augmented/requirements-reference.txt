@@ -1,0 +1,12 @@
+# Recorded SuperPOD environment, not an instruction to reinstall CUDA torch.
+# Python3.11.5; torch/torchvision from the CUDA12.1 wheel index.
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+Pillow==12.2.0
+scikit-learn==1.6.1
+matplotlib==3.10.9
+ftfy==6.3.1
+regex==2026.11.15
+tqdm==4.70.1
+# UFD legacy pkg_resources also requires a compatible setuptools (e.g.80.9.0 locally).
